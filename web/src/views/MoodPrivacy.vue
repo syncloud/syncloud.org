@@ -20,7 +20,7 @@
         <p data-testid="mood-privacy-effective">
           Effective date: 23 December 2026
         </p>
-        <p>Syncloud Mood (org.syncloud.mood) is a free Android app, with no ads, that recommends music for Spotify. It is published by SYNCLOUD LTD, 42 Quaggy Walk, London SE3 9EJ, United Kingdom.</p>
+        <p>Syncloud Mood (org.syncloud.mood) is a free Android app, with no ads, that recommends music for Spotify. It is published by SYNCLOUD LTD, United Kingdom.</p>
         <p>
           This policy covers the app. The syncloud.org website and the syncloud.it account service have a policy of their own:
           <router-link
@@ -134,8 +134,7 @@
         <h2 class="sc-h2">
           Contact Us
         </h2>
-        <p>SYNCLOUD LTD, 42 Quaggy Walk, London SE3 9EJ, United Kingdom.</p>
-        <p>Write to <a href="mailto:support@syncloud.it">support@syncloud.it</a>.</p>
+        <p>Write to SYNCLOUD LTD at <a href="mailto:support@syncloud.it">support@syncloud.it</a>.</p>
       </div>
     </section>
   </div>
