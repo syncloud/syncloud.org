@@ -148,7 +148,8 @@
     "a10": "Os clientes têm 14 dias após a receção do dispositivo para o devolver e obter um reembolso. Os custos de envio não são reembolsáveis. Os dispositivos defeituosos são substituídos gratuitamente no prazo de 6 meses a partir da data de compra."
   },
   "privacy": {
-    "heading": "Política de Privacidade"
+    "heading": "Política de Privacidade",
+    "mood_heading": "Política de Privacidade do Syncloud Mood"
   },
   "download": {
     "choose_title": "Escolha o seu dispositivo",

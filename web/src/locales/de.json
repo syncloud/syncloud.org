@@ -148,7 +148,8 @@
     "a10": "Kunden haben nach Erhalt des Geräts 14 Tage Zeit, es zurückzugeben und eine Rückerstattung zu erhalten. Portokosten werden nicht erstattet. Fehlerhafte Geräte werden innerhalb von 6 Monaten ab Kaufdatum kostenlos ersetzt."
   },
   "privacy": {
-    "heading": "Datenschutzerklärung"
+    "heading": "Datenschutzerklärung",
+    "mood_heading": "Datenschutzerklärung für Syncloud Mood"
   },
   "download": {
     "choose_title": "Gerät auswählen",

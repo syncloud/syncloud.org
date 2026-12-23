@@ -7,6 +7,7 @@ export const routes = [
   { path: '/leaflet', name: 'Leaflet', component: () => import('../views/Leaflet.vue') },
   { path: '/faq', name: 'Faq', component: () => import('../views/Faq.vue'), alias: '/faq.html' },
   { path: '/privacy', name: 'Privacy', component: () => import('../views/Privacy.vue'), alias: '/privacy.html' },
+  { path: '/mood/privacy', name: 'MoodPrivacy', component: () => import('../views/MoodPrivacy.vue') },
   { path: '/articles', name: 'Articles', component: () => import('../views/Articles.vue'), meta: { language: 'en' } },
   ...articles.map(entry => ({
     path: `/articles/${entry.slug}`,
