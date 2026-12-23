@@ -69,7 +69,7 @@ describe('views render', () => {
     expect(wrapper.get('[data-testid="mood-privacy-heading"]').text()).toBe(en.privacy.mood_heading)
     expect(wrapper.get('[data-testid="mood-privacy-effective"]').text()).toBe('Effective date: 23 December 2026')
     expect(wrapper.get('[data-testid="mood-privacy-site-link"]').attributes('href')).toBe('/privacy')
-    expect(wrapper.text()).toContain('SYNCLOUD LTD, 42 Quaggy Walk, London SE3 9EJ, United Kingdom')
+    expect(wrapper.text()).toContain('It is published by SYNCLOUD LTD, United Kingdom.')
     const links = wrapper.findAll('a').map(link => link.attributes('href'))
     expect(links).toEqual(expect.arrayContaining([
       'mailto:support@syncloud.it',
