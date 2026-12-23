@@ -148,7 +148,8 @@
     "a10": "Les clients disposent de 14 jours après la réception de l'appareil pour le retourner et obtenir un remboursement. Les frais de port ne sont pas remboursables. Les appareils défectueux sont remplacés gratuitement dans les 6 mois suivant la date d'achat."
   },
   "privacy": {
-    "heading": "Politique de confidentialité"
+    "heading": "Politique de confidentialité",
+    "mood_heading": "Politique de confidentialité de Syncloud Mood"
   },
   "download": {
     "choose_title": "Choisissez votre appareil",

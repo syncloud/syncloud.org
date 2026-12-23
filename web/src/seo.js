@@ -49,6 +49,11 @@ const PAGES = {
     path: '/privacy',
     title: 'Privacy policy - Syncloud',
     description: 'What personal information Syncloud collects, why it is needed, and who it is shared with.'
+  },
+  MoodPrivacy: {
+    path: '/mood/privacy',
+    title: 'Syncloud Mood privacy policy - Syncloud',
+    description: 'What the Syncloud Mood Android app does with your Spotify data, which music services it asks, and what it keeps on your phone.'
   }
 }
 

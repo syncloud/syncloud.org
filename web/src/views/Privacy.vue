@@ -16,6 +16,15 @@
         style="max-width:820px"
       >
         <p>Syncloud is built by Syncloud Ltd. The platform itself is open source and free to download and run on your own hardware. The account service at syncloud.it, which gives a device a domain name and a certificate, is a paid subscription after a free trial, and assembled devices are sold. This policy covers the syncloud.org website and the syncloud.it account service.</p>
+        <p>
+          The Syncloud Mood app for Android has a policy of its own:
+          <router-link
+            to="/mood/privacy"
+            data-testid="privacy-mood-link"
+          >
+            Syncloud Mood privacy policy
+          </router-link>
+        </p>
         <p>This page is used to inform visitors regarding our policies with the collection, use, and disclosure of Personal Information if anyone decided to use our Service.</p>
         <p>If you choose to use our Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that we collect is used for providing and improving the Service. We will not use or share your information with anyone except as described in this Privacy Policy.</p>
         <p>The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which is accessible at Syncloud unless otherwise defined in this Privacy Policy.</p>

@@ -6,10 +6,14 @@ import en from '../src/locales/en.json'
 import Index from '../src/views/Index.vue'
 import Faq from '../src/views/Faq.vue'
 import NotFound from '../src/views/NotFound.vue'
+import Privacy from '../src/views/Privacy.vue'
+import MoodPrivacy from '../src/views/MoodPrivacy.vue'
 
 const i18n = createI18n({ legacy: false, locale: 'en', messages: { en } })
 
 const RouterLinkStub = { template: '<a><slot /></a>' }
+
+const RouterLinkTarget = { props: ['to'], template: '<a :href="to"><slot /></a>' }
 
 describe('views render', () => {
   it('Index shows the hero title and carousel', () => {
@@ -49,5 +53,31 @@ describe('views render', () => {
     expect(wrapper.get('[data-testid="notfound-heading"]').text()).toBe(en.notfound.heading)
     expect(wrapper.get('[data-testid="notfound-body"]').text()).toBe(en.notfound.body)
     expect(wrapper.find('[data-testid="notfound-home"]').exists()).toBe(true)
+  })
+
+  it('Privacy leads to the Mood app policy', () => {
+    const wrapper = mount(Privacy, {
+      global: { plugins: [i18n], stubs: { RouterLink: RouterLinkTarget } }
+    })
+    expect(wrapper.get('[data-testid="privacy-mood-link"]').attributes('href')).toBe('/mood/privacy')
+  })
+
+  it('MoodPrivacy dates the policy, names the publisher and links each service policy', () => {
+    const wrapper = mount(MoodPrivacy, {
+      global: { plugins: [i18n], stubs: { RouterLink: RouterLinkTarget } }
+    })
+    expect(wrapper.get('[data-testid="mood-privacy-heading"]').text()).toBe(en.privacy.mood_heading)
+    expect(wrapper.get('[data-testid="mood-privacy-effective"]').text()).toBe('Effective date: 23 December 2026')
+    expect(wrapper.get('[data-testid="mood-privacy-site-link"]').attributes('href')).toBe('/privacy')
+    expect(wrapper.text()).toContain('SYNCLOUD LTD, 42 Quaggy Walk, London SE3 9EJ, United Kingdom')
+    const links = wrapper.findAll('a').map(link => link.attributes('href'))
+    expect(links).toEqual(expect.arrayContaining([
+      'mailto:support@syncloud.it',
+      'https://www.spotify.com/legal/privacy-policy/',
+      'https://www.deezer.com/legal/personal-datas',
+      'https://metabrainz.org/privacy',
+      'https://policies.google.com/privacy',
+      'https://ico.org.uk/make-a-complaint/'
+    ]))
   })
 })

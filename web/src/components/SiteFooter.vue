@@ -23,7 +23,10 @@
         <router-link to="/faq">
           {{ $t('nav.faq') }}
         </router-link>
-        <router-link to="/privacy">
+        <router-link
+          to="/privacy"
+          data-testid="footer-privacy"
+        >
           {{ $t('nav.privacy') }}
         </router-link>
         <a href="https://github.com/syncloud/platform">GitHub</a>
