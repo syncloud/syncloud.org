@@ -60,7 +60,7 @@ without changing what the rest of the site is shown in.
 ## Deploy
 
 CI (`.drone.jsonnet`) deploys **uat** (`test.syncloud.org`) on every push and
-**prod** (`syncloud.org`) on push to `stable`. Each deploy unpacks `web/dist`
+**prod** (`syncloud.org`) on push to `master`. Each deploy unpacks `web/dist`
 into `/var/www/syncloud.org/<build#>`, flips the `current` symlink, keeps the
 last 5 builds and reloads Caddy (`deploy/deploy.sh`). Hosts and keys come from
 the Drone secrets `uat_deploy_host|user|key|url` and `prod_…`.

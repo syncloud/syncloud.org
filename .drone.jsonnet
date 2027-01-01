@@ -134,7 +134,7 @@ local version = "${DRONE_BUILD_NUMBER}";
                 "./ci/deploy-run.sh " + version,
                 "./ci/deploy-verify.sh"
             ],
-            when: { event: ["push"], branch: ["stable"] }
+            when: { event: ["push"], branch: ["master"] }
         }
     ],
     services: [
